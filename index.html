@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GREECE Scholarship & University Guide (2026 Edition)</title>
+
+  <!-- Tabler Core (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css"/>
+
+  <!-- Tabler Theme Overrides -->
+  <style>
+    /* ================================
+       Tabler Theme (Ghana accents)
+       ================================ */
+    :root{
+      /* Brand palette */
+      --ghana-red:    #c62828;
+      --ghana-yellow: #fdd835;
+      --ghana-green:  #2e7d32;
+
+      /* Tabler core tokens */
+      --tblr-primary: var(--ghana-green);
+      --tblr-success: var(--ghana-green);
+      --tblr-danger:  var(--ghana-red);
+      --tblr-warning: var(--ghana-yellow);
+
+      --tblr-body-bg: #ffffff;
+      --tblr-body-color:#111111;
+      --tblr-muted:   #4b5563;
+      --tblr-border-color:#e5e7eb;
+
+      /* Tables */
+      --tblr-table-bg: #ffffff;
+      --tblr-table-striped-bg: #fcfffb; /* subtle green tint */
+      --tblr-card-border-radius: .75rem;
+    }
+
+    html, body { background: var(--tblr-body-bg); color: var(--tblr-body-color); }
+
+    /* Layout container: keep it narrow for print/readability */
+    .container-narrow{ max-width: 1100px; margin: 0 auto; padding: 1.25rem; }
+
+    /* Decorative Ghana stripe (no header background) */
+    .gh-stripe{
+      height:10px;
+      background:linear-gradient(90deg,var(--ghana-red) 0 33.33%, var(--ghana-yellow) 33.33% 66.66%, var(--ghana-green) 66.66% 100%);
+    }
+
+    /* Clean header: no background color blocks */
+    .header-clean{
+      border-bottom: 4px solid var(--ghana-green);
+      padding: 1rem 0 .5rem;
+      background: #fff;
+    }
+    .subtitle{ color: var(--tblr-muted); }
+
+    /* Section titles: left border only, no fill */
+    .section-title{
+      font-size: 1.25rem;
+      margin: 1.75rem 0 .75rem;
+      padding-left: .75rem;
+      border-left: 8px solid var(--ghana-green);
+      background: #fff;
+    }
+
+    /* Cards wrap tables and content */
+    .card { border-radius: var(--tblr-card-border-radius); }
+    .card-header { background: #fff; border-bottom: 2px solid var(--tblr-border-color); }
+    .card-title { margin: 0; font-weight: 700; }
+
+    /* Table: full width, caption visible, URLs inline */
+    .table caption{
+      caption-side: top;
+      text-align:left;
+      font-weight: 700;
+      padding: .85rem 1rem .6rem;
+      background:#fff;
+      color: var(--tblr-body-color);
+      border-bottom: 2px solid var(--tblr-border-color);
+    }
+    .table td, .table th{ vertical-align: top; }
+    .table-responsive{ border-top-left-radius: 0; border-top-right-radius: 0; }
+
+    /* URL chip */
+    .url{
+      display:inline-block;
+      margin-top: .25rem;
+      padding: .15rem .45rem;
+      border-radius: .5rem;
+      background: #fff8e1;
+      border: 1px solid #f6e27d;
+      font-family: ui-monospace, Menlo, Consolas, monospace;
+      font-size: .9em;
+      word-break: break-all;
+    }
+    a, a:visited{
+      color: var(--ghana-red);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--ghana-red);
+    }
+
+    /* Notes list */
+    .notes{ padding-left: 1.25rem; margin: 0; }
+    .notes li{ margin: .45rem 0; }
+
+    /* Callout */
+    .callout{
+      border-left: 6px solid var(--ghana-yellow);
+      background: #fffde7;
+      padding: .9rem 1rem;
+      border-radius: .5rem;
+      margin: .75rem 0 1.25rem;
+    }
+
+    /* Print: A4 + page breaks */
+    .page-break{ break-before: page; page-break-before: always; }
+    @page{ size: A4; margin: 16mm; }
+    @media print{
+      .container-narrow{ padding: 0; }
+      .gh-stripe{ height:6px; }
+      a{ color:#000; border-bottom: none; }
+      .header-clean{ border-bottom: 2px solid #000; }
+      .card{ box-shadow: none !important; border-color: #000; }
+      .card-header{ border-bottom-color: #000; }
+      .table caption{ border-bottom: 2px solid #000; }
+      .section-title{ border-left: 8px solid #000; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Ghana accent stripe -->
+  <div class="gh-stripe"></div>
+
+  <div class="container-narrow">
+    <!-- Header -->
+    <header class="header-clean">
+      <div class="d-flex align-items-center justify-content-between">
+        <div>
+          <h1 class="h1 mb-1">GREECE Scholarship &amp; University Guide (2026 Edition)</h1>
+          <p class="subtitle mb-2">For Ghanaian students — document checklist, scholarships, application timeline, and notes.</p>
+        </div>
+        <span class="badge" style="font-weight:700;background:linear-gradient(90deg,var(--ghana-red),var(--ghana-yellow),var(--ghana-green));color:#111;border:1px solid rgba(0,0,0,.15);">2026 Intake</span>
+      </div>
+    </header>
+
+    <!-- A. Standard Documents -->
+    <section id="standard-documents" class="mt-3">
+      <h2 class="section-title">A. Standard Documents (Applications + Visa/Residence)</h2>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Standard Documents</h3>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-striped">
+            <caption>Standard Documents</caption>
+            <thead>
+              <tr>
+                <th>Document</th>
+                <th>Notes / What Admissions or Consulate Typically Expect</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Valid passport</td><td>6+ months validity beyond intended stay; 1–2 blank pages.</td></tr>
+              <tr><td>Passport photo(s)</td><td>Recent color photo(s), ICAO standard.</td></tr>
+              <tr><td>University application form(s)</td><td>Completed online portal form for each program; some charge an application fee.</td></tr>
+              <tr><td>Academic records</td><td>Official transcripts + diploma/degree certificates; certified translations (Greek/English) when required.</td></tr>
+              <tr><td>Proof of language</td><td>English (IELTS/TOEFL or equivalent) for English-taught; Greek proficiency for Greek-taught. Program page specifies level.</td></tr>
+              <tr><td>CV / Résumé</td><td>Up-to-date; aligned to program focus.</td></tr>
+              <tr><td>Motivation / Personal statement</td><td>Answer program prompts; show academic/career fit.</td></tr>
+              <tr><td>Recommendation letters</td><td>Usually two (academic/professional).</td></tr>
+              <tr><td>Portfolio / sample work (if applicable)</td><td>For design/arts/architecture and similar fields.</td></tr>
+              <tr><td>Application fee receipt (if any)</td><td>Upload proof where requested.</td></tr>
+              <tr><td>Admission/Offer letter (for visa)</td><td>Required to apply for the Greek National (D) student visa.</td></tr>
+              <tr><td>Proof of funds</td><td>Recent bank statements/sponsor letter as instructed by consulate.</td></tr>
+              <tr><td>Proof of accommodation</td><td>Lease, dorm assignment, or host invitation (visa stage).</td></tr>
+              <tr><td>Health insurance</td><td>Travel/health coverage meeting Schengen requirements (visa + residence).</td></tr>
+              <tr><td>Police clearance (criminal record)</td><td>From competent authority (visa stage).</td></tr>
+              <tr><td>Medical certificate (if requested)</td><td>Some consulates require a physician’s note.</td></tr>
+              <tr><td>Visa application form</td><td>National visa (D) form + photo(s); submit to Greek consulate/authorized center.</td></tr>
+              <tr><td>Residence permit documents (post-arrival)</td><td>Apply within ~30 days after arrival for studies &gt;90 days; similar docs to visa.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. Scholarships & Universities -->
+    <section id="scholarships" class="page-break">
+      <h2 class="section-title">B. Scholarships &amp; Universities</h2>
+
+      <!-- Full scholarships -->
+      <div class="card mb-3">
+        <div class="card-header">
+          <h3 class="card-title">1) Full Scholarships (tuition + stipend + extras)</h3>
+        </div>
+        <div class="table-responsive">
+          <table class="table">
+            <caption>Full Scholarships</caption>
+            <thead>
+              <tr>
+                <th>Scholarship / University</th>
+                <th>What it Covers</th>
+                <th>Eligible Level(s)</th>
+                <th>Application Deadline (2026 Intake)</th>
+                <th>Application Portal (URL shown inline)</th>
+                <th>Checklist of Required Documents</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Erasmus Mundus Joint Masters (EMJM) — consortia with Greek universities</strong></td>
+                <td>Full participation costs/tuition, monthly stipend, travel &amp; installation allowance, insurance.</td>
+                <td>Master’s</td>
+                <td>Typical window: Oct&nbsp;2025 – Jan/Feb&nbsp;2026 (varies by consortium).</td>
+                <td>
+                  <a href="https://www.erasmusmundus.eu" target="_blank" rel="noopener">https://www.erasmusmundus.eu</a>
+                  <span class="url">https://www.erasmusmundus.eu</span>
+                </td>
+                <td>Transcripts &amp; diploma, passport, English proficiency, CV, motivation letter, recommendation letters; some programs request portfolio/interview.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Partial scholarships -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">2) Partial Scholarships (tuition waivers / fee reductions / living-cost support)</h3>
+        </div>
+        <div class="table-responsive">
+          <table class="table">
+            <caption>Partial Scholarships</caption>
+            <thead>
+              <tr>
+                <th>Scholarship / University</th>
+                <th>What it Covers</th>
+                <th>Eligible Level(s)</th>
+                <th>Application Deadline (2026 Intake)</th>
+                <th>Application Portal (URL shown inline)</th>
+                <th>Checklist of Required Documents</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>International Hellenic University (IHU) — UCIPS Scholarships</strong></td>
+                <td>Merit scholarships: full/partial <em>tuition</em> waivers; special awards by MSc.</td>
+                <td>Master’s</td>
+                <td>Program-specific; international rounds often late Jun–Aug&nbsp;2026.</td>
+                <td>
+                  <a href="https://www.ihu.gr/ucips/scholarships" target="_blank" rel="noopener">https://www.ihu.gr/ucips/scholarships</a>
+                  <span class="url">https://www.ihu.gr/ucips/scholarships</span>
+                </td>
+                <td>MSc application, transcripts, passport, English proof, CV, motivation letter, references.</td>
+              </tr>
+              <tr>
+                <td><strong>Athens University of Economics &amp; Business (AUEB) — Program Scholarships</strong></td>
+                <td>Tuition-fee scholarships/waivers by merit and sometimes socio-economic criteria (amount varies by MSc).</td>
+                <td>Master’s</td>
+                <td>Program-specific, usually Spring–Summer&nbsp;2026.</td>
+                <td>
+                  <a href="https://www.dept.aueb.gr/el/msc-isfm/content/scholarships-and-academic-performance-awards" target="_blank" rel="noopener">https://www.dept.aueb.gr/el/msc-isfm/content/scholarships-and-academic-performance-awards</a>
+                  <span class="url">https://www.dept.aueb.gr/el/msc-isfm/content/scholarships-and-academic-performance-awards</span>
+                </td>
+                <td>Program application docs + any scholarship statement/evidence required.</td>
+              </tr>
+              <tr>
+                <td><strong>Aristotle University of Thessaloniki (AUTH) — Scholarships (various)</strong></td>
+                <td>Mix of awards for non-Greek students (incl. language &amp; culture scholarships; some short research stipends). Degree-tuition waivers vary by school.</td>
+                <td>Bachelor / Master’s / PhD (varies)</td>
+                <td>Calls open through the year; 2026 cycles announced on AUTH pages.</td>
+                <td>
+                  <a href="https://www.auth.gr/en/scholarships-en" target="_blank" rel="noopener">https://www.auth.gr/en/scholarships-en</a>
+                  <span class="url">https://www.auth.gr/en/scholarships-en</span>
+                </td>
+                <td>Standard academic docs; some calls require research plan/Greek language placement.</td>
+              </tr>
+              <tr>
+                <td><strong>WISTA Hellas × AUEB (Women in Maritime) — 50% MSc ISFM</strong></td>
+                <td>50% tuition waiver for AUEB MSc in International Shipping, Finance &amp; Management (women applicants in maritime). Annual call.</td>
+                <td>Master’s</td>
+                <td>Expected mid-2026 (watch AUEB/WISTA sites).</td>
+                <td>
+                  <a href="https://wistahellas.gr/scholarship-2025-2026-wista-hellas-scholarship-athens-university-of-economics-and-business-aueb/" target="_blank" rel="noopener">https://wistahellas.gr/scholarship-2025-2026-wista-hellas-scholarship-athens-university-of-economics-and-business-aueb/</a>
+                  <span class="url">https://wistahellas.gr/scholarship-2025-2026-wista-hellas-scholarship-athens-university-of-economics-and-business-aueb/</span>
+                </td>
+                <td>Degree application + CV, motivation, references; evidence of maritime focus as requested.</td>
+              </tr>
+              <tr>
+                <td><strong>Greek MFA Bilateral Scholarships (via embassies)</strong></td>
+                <td>Often a monthly stipend; sometimes language tuition/textbooks; terms vary by country. Tuition coverage is not guaranteed.</td>
+                <td>Mostly Undergraduate (Greek-taught)</td>
+                <td>Typically Aug–Sep&nbsp;2026 (check the Greek consular channel for Ghana).</td>
+                <td>
+                  Example post:
+                  <a href="https://www.mfa.gr/missionsabroad/en/jerusalem-en/news/greece-is-offering-three-scholarships-for-studies-in-greek-universities-for-the-academic-year-2025-2026.html" target="_blank" rel="noopener">https://www.mfa.gr/missionsabroad/en/jerusalem-en/news/greece-is-offering-three-scholarships-for-studies-in-greek-universities-for-the-academic-year-2025-2026.html</a>
+                  <span class="url">https://www.mfa.gr/missionsabroad/en/jerusalem-en/news/greece-is-offering-three-scholarships-for-studies-in-greek-universities-for-the-academic-year-2025-2026.html</span>
+                </td>
+                <td>Embassy form + transcripts, translations to Greek, interview; Greek language prep may be needed.</td>
+              </tr>
+              <tr>
+                <td><strong>Study in Greece (SiG) — Scholarships Portal (Aggregator)</strong></td>
+                <td>Central portal listing many scholarship calls (state, universities, foundations). Use filters for 2026.</td>
+                <td>All</td>
+                <td>Rolling (each listing has its own 2026 date).</td>
+                <td>
+                  <a href="https://scholar.studyingreece.edu.gr" target="_blank" rel="noopener">https://scholar.studyingreece.edu.gr</a>
+                  <span class="url">https://scholar.studyingreece.edu.gr</span>
+                </td>
+                <td>Follow each listing’s checklist (docs, translations, deadlines) per call.</td>
+              </tr>
+              <tr>
+                <td><strong>Ghana Scholarship Secretariat (GSS)</strong></td>
+                <td>National co-funding that can support Greek study after you hold an offer; follow GSS process.</td>
+                <td>Bachelor / Master’s / PhD</td>
+                <td>Apply after admission (GSS cycles run year-round).</td>
+                <td>
+                  <a href="https://scholarships.gov.gh" target="_blank" rel="noopener">https://scholarships.gov.gh</a>
+                  <span class="url">https://scholarships.gov.gh</span>
+                </td>
+                <td>Admission letter, transcripts, national ID, and GSS online test/interview steps.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Heads-up:</strong> Some Greek foundation calls pause in certain years. Always verify the 2026 cycle before planning.
+      </div>
+    </section>
+
+    <!-- C. Timeline -->
+    <section id="timeline" class="page-break">
+      <h2 class="section-title">C. Month-by-Month Application Timeline (2026 Intake)</h2>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">2026 Timeline</h3>
+        </div>
+        <div class="table-responsive">
+          <table class="table">
+            <caption>2026 Timeline</caption>
+            <thead>
+              <tr>
+                <th>Month (2026)</th>
+                <th>Key Actions</th>
+                <th>Deadlines / Anchors</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>January</strong></td><td>Finalize EMJM applications; sit/submit IELTS/TOEFL if needed; line up referees.</td><td>Many EMJM consortia close Jan–Feb 2026.</td></tr>
+              <tr><td><strong>February</strong></td><td>Submit EMJM; shortlist Greek MScs (IHU, AUEB, AUTH); start certified translations.</td><td>Some EMJM deadlines continue into February.</td></tr>
+              <tr><td><strong>March</strong></td><td>Track Greek MSc openings; draft motivation/CV per program; check SiG portal weekly.</td><td>Multiple program calls open in Spring.</td></tr>
+              <tr><td><strong>April</strong></td><td>Apply to 2–4 target MScs; request tuition-waiver consideration where available.</td><td>AUEB program scholarships run with course applications.</td></tr>
+              <tr><td><strong>May</strong></td><td>Continue applications; prepare proof-of-funds plan (GSS + personal/sponsor).</td><td>&nbsp;</td></tr>
+              <tr><td><strong>June</strong></td><td>Submit remaining program apps (intl rounds often Jun–Jul); order police certificate early.</td><td>IHU deadlines for non-Greek applicants typically by late July.</td></tr>
+              <tr><td><strong>July</strong></td><td>Accept offers, pay deposits; start housing search; book visa appointment slot.</td><td>&nbsp;</td></tr>
+              <tr><td><strong>August</strong></td><td>Watch for Greek MFA bilateral scholarship calls (if Ghana included) and apply via consular channel.</td><td>Past calls posted early–mid August with early-September deadlines.</td></tr>
+              <tr><td><strong>September</strong></td><td>Compile National D-visa file: admission letter, funds, insurance, accommodation, translations.</td><td>Follow Greek consular visa checklist exactly.</td></tr>
+              <tr><td><strong>October</strong></td><td>Travel/arrival; register at university; apply for residence permit within ~30 days; open Greek bank account if required.</td><td>Residence permit processing can take several weeks—apply early.</td></tr>
+              <tr><td><strong>Nov–Dec</strong></td><td>Finalize residence card; enroll in free Greek language classes where offered; keep all legalization copies for records.</td><td>Some universities (e.g., IHU) offer free Greek classes to international postgrads.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Notes -->
+    <section id="notes" class="page-break">
+      <h2 class="section-title">D. Notes &amp; Tips</h2>
+      <div class="card">
+        <div class="card-body">
+          <ul class="notes">
+            <li><strong>Translations &amp; legalization:</strong> Many documents must be officially translated (Greek/English) and legalized (Apostille or consular). Budget 3–4 weeks.</li>
+            <li><strong>Visa vs. residence permit:</strong> The National (D) visa gets you into Greece; the residence permit keeps you legal for the full degree—apply soon after arrival.</li>
+            <li><strong>Pick programs with funding hooks:</strong> Prioritize EMJM (full) and programs offering tuition waivers (IHU, AUEB). Use the SiG Scholarships portal to catch new calls.</li>
+            <li><strong>Embassy checks:</strong> MFA bilateral calls vary by country and year. Ghana inquiries go via the Greek consular channel in Accra.</li>
+            <li><strong>Ghana co-funding:</strong> Apply to the Ghana Scholarship Secretariat after you hold an offer (they require admission documents).</li>
+            <li><strong>Language reality:</strong> Most Greek undergrads are Greek-taught; English-taught master’s options are expanding—verify language on each program page.</li>
+            <li><strong>Keep copies:</strong> Save scans of everything (including translations) for visa/residence renewals.</li>
+            <li><strong>Plan for living costs:</strong> Partial scholarships often waive tuition but not living costs—budget for rent, insurance, residence fees, and deposits.</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <div class="text-secondary">
+            Inspired by
+            <a href="https://web.facebook.com/nomore.walls.1" target="_blank" rel="noopener noreferrer">Mr No More Walls</a>
+            <span class="url">https://web.facebook.com/nomore.walls.1</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Tabler JS (optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+</body>
+</html>
